@@ -17,11 +17,11 @@ quá trình thực tập theo hướng dẫn của giảng viên.
 
 ### 01. Thực tập cơ bản
 
-- [ ] Chuẩn bị môi trường
-- [ ] HTML
-- [ ] Markdown
-- [ ] Git
-- [ ] GitHub
+- [x] 01. Chuẩn bị môi trường
+- [x] 02. HTML
+- [x] 03. Markdown
+- [ ] 04. Git
+- [ ] 05. GitHub
 
 Các nội dung tiếp theo sẽ được cập nhật theo
 nhiệm vụ và học liệu do giảng viên cung cấp.
