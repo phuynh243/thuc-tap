@@ -84,5 +84,22 @@
 
 ## 4. Kết quả thực hành
 
-Cập nhật sau khi hoàn thành các bài tập Markdown.
+- Hoàn thành toàn bộ bài tập trên Markdown Tutorial.
+- Nắm được cú pháp Markdown cơ bản.
+- Biết định dạng tiêu đề, văn bản và danh sách.
+- Biết chèn hình ảnh, liên kết và trích dẫn.
+- Biết trình bày mã nguồn và bảng biểu.
+- Sử dụng chức năng Markdown Preview trong VS Code.
+- Biết áp dụng Markdown vào viết báo cáo thực tập.
+
+## 5. Hình ảnh minh chứng
+
+![Hoàn thành Markdown Tutorial](./ket-qua-markdown.png)
+
+## 6. Kết luận
+
+Đã hoàn thành nội dung học tập Markdown cơ bản
+theo học liệu của giảng viên. Có thể sử dụng
+Markdown để trình bày tài liệu và báo cáo
+tiến độ thực tập trên GitHub.
 
